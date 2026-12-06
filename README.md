@@ -12,3 +12,5 @@ python app.py
 - User details form
 - Profile Card generation
 - Simple & Clean UI
+## Screenshot
+![Screenshot](Screenshot%202026-12-06%20102246.png)
