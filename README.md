@@ -14,3 +14,6 @@ python app.py
 - Simple & Clean UI
 ## Screenshot
 ![Screenshot](Screenshot%202026-12-06%20102246.png)
+## Screenshots
+![Screenshot 1](Screenshot%202026-12-06%20102246.png)
+![Screenshot 2](Screenshot%202026-12-06%20103415.png)
